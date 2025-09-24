@@ -7,3 +7,108 @@
     --Grey-500 : hsl(186, 15%, 59%);
     --Grey-900 : hsl(187, 24%, 22%);
 }
+body{
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    padding-bottom: 10px;
+    background-color: hsl(148, 38%, 91%);
+}
+.form-container{
+    display: flex;
+    flex-direction: column;
+    color: var(--Grey-900);
+   
+    border-radius: 19px;
+    font-family: "Karla", sans-serif;
+    background-color: var(--White); 
+    padding-left: 30px;
+    padding-bottom: 550px;
+    padding-right: 30px;
+    
+    font-size: 16px;
+}
+
+.yes{
+    display: flex;
+    
+    
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+}
+.no{
+    margin-left: 10px; 
+}
+.ahh{
+    width: 610px;
+    padding-bottom: 19px;
+    border-radius: 5px;
+     border: solid 1px var(--Grey-500);
+     margin-top: 10px;
+}
+.query{
+    display: flex;
+    flex-direction: column;
+    margin-top: 19px;
+    
+}
+.wow{
+    display: flex;
+    margin-top: 10px;
+}
+.fig{
+    margin-left: 300px;
+    border: red;
+}
+.own{
+    width: 300px;
+    margin-top: 8px;
+    padding-bottom: 19px;
+    border: solid 1px var(--Grey-500);
+    border-radius: 5px;
+}
+.message{
+    display: flex;
+    flex-direction: column;
+    margin-top: 19px;
+}
+.out{
+    margin-right: 15px;
+    
+}
+
+.body{
+    border-radius: 8px;
+    margin-top: 15px;
+    width: 610px;
+    padding-bottom: 10px;
+}
+.submit{
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+  
+}
+.our{
+    display: flex;
+    justify-content: center;
+}
+.sub{
+    width: 600px;
+    color: var(--White);
+    text-align: center;
+    padding-top: 15px;
+
+    padding-bottom: 15px;
+    border-radius: 8px;
+    background-color: var(--Gree-600);
+    border: solid 1px var(--Gree-600);
+
+}
+.checkbox{
+    margin-top: 30px;
+
+}
